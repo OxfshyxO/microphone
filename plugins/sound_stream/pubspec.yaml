@@ -1,0 +1,18 @@
+name: sound_stream
+version: 1.0.0
+homepage: https://example.com
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: vn.casperpas.sound_stream
+        pluginClass: SoundStreamPlugin

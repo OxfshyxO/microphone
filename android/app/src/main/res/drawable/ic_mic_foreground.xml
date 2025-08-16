@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 自定义前景图标：麦克风 + 声波（白色，适配自适应图标前景） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 圆角方形底板（半透明白，增加层次；部分 Launcher 会忽略前景透明度，仅作微弱投影感） -->
+    <path
+        android:fillColor="#14FFFFFF"
+        android:pathData="M18,30 a12,12 0 0,1 12,-12 h48 a12,12 0 0,1 12,12 v48 a12,12 0 0,1 -12,12 h-48 a12,12 0 0,1 -12,-12 z"/>
+
+    <!-- 麦克风主体（中置） -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="nonZero"
+        android:pathData="M54,30c6.627,0 12,5.373 12,12v12c0,6.627 -5.373,12 -12,12 -6.627,0 -12,-5.373 -12,-12v-12c0,-6.627 5.373,-12 12,-12z"/>
+    <!-- 麦克风底座与柄 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M43,66c0,6.075 4.925,11 11,11 6.075,0 11,-4.925 11,-11h-4c0,3.866 -3.134,7 -7,7 -3.866,0 -7,-3.134 -7,-7h-4zM52,79h4v6h-4z"/>
+
+    <!-- 左侧声波（三段） -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M36,44h3v20h-3z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M31,48h3v12h-3z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M26,52h3v4h-3z"/>
+
+    <!-- 右侧声波（三段） -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M69,44h3v20h-3z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M74,48h3v12h-3z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M79,52h3v4h-3z"/>
+  
+    <!-- 微弱高光（上缘弧形） -->
+    <path
+        android:fillColor="#20FFFFFF"
+        android:pathData="M18,30 a12,12 0 0,1 12,-12 h48 a12,12 0 0,1 12,12 v4 h-72z"/>
+</vector>
